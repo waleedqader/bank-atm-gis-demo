@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.976,
+          36.2005
+        ]
+      },
+      "properties": {
+        "hub_id": "ERB-HUB-01",
+        "name": "Central Cash Depot",
+        "name_ar": "مستودع النقد المركزي",
+        "address": "60m Road, Erbil",
+        "address_ar": "شارع 60 متر، أربيل"
+      }
+    }
+  ]
+}

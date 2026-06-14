@@ -1,0 +1,2532 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "title": "Bank ATM Network — Erbil (SYNTHETIC DEMO DATA)",
+    "disclaimer": "Synthetic data, not affiliated with any institution.",
+    "generated": "2026-06-14T09:00:00",
+    "seed": 42,
+    "count": 90
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.003538,
+          36.232792
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-001",
+        "terminal_id": "63843426",
+        "branch_name": "Ankawa Branch 1",
+        "branch_name_ar": "فرع عنكاوا 1",
+        "district": "Ankawa",
+        "district_ar": "عنكاوا",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 68,
+        "cash_iqd": 93950000,
+        "daily_transactions": 605,
+        "uptime_pct": 98.4,
+        "fault_code": null,
+        "last_refill_date": "2026-05-30",
+        "last_txn_timestamp": "2026-06-14T07:01:51",
+        "install_date": "2023-02-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.991532,
+          36.250859
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-002",
+        "terminal_id": "28740864",
+        "branch_name": "Ankawa Branch 2",
+        "branch_name_ar": "فرع عنكاوا 2",
+        "district": "Ankawa",
+        "district_ar": "عنكاوا",
+        "atm_type": "branch",
+        "status": "low_cash",
+        "cash_level_pct": 14,
+        "cash_iqd": 19800000,
+        "daily_transactions": 648,
+        "uptime_pct": 96.8,
+        "fault_code": null,
+        "last_refill_date": "2026-06-11",
+        "last_txn_timestamp": "2026-06-14T06:48:29",
+        "install_date": "2025-02-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.998134,
+          36.242567
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-003",
+        "terminal_id": "16323852",
+        "branch_name": "Ankawa Kiosk 3",
+        "branch_name_ar": "كشك عنكاوا 3",
+        "district": "Ankawa",
+        "district_ar": "عنكاوا",
+        "atm_type": "mall_kiosk",
+        "status": "online",
+        "cash_level_pct": 82,
+        "cash_iqd": 118050000,
+        "daily_transactions": 547,
+        "uptime_pct": 98.4,
+        "fault_code": null,
+        "last_refill_date": "2026-06-06",
+        "last_txn_timestamp": "2026-06-14T07:54:25",
+        "install_date": "2025-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.991105,
+          36.250498
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-004",
+        "terminal_id": "25374874",
+        "branch_name": "Ankawa Standalone 4",
+        "branch_name_ar": "صراف مستقل عنكاوا 4",
+        "district": "Ankawa",
+        "district_ar": "عنكاوا",
+        "atm_type": "standalone",
+        "status": "offline",
+        "cash_level_pct": 53,
+        "cash_iqd": 72450000,
+        "daily_transactions": 32,
+        "uptime_pct": 90.0,
+        "fault_code": "COMMS_LOSS",
+        "last_refill_date": "2026-06-03",
+        "last_txn_timestamp": "2026-06-11T10:12:00",
+        "install_date": "2024-02-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.986148,
+          36.25371
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-005",
+        "terminal_id": "78139880",
+        "branch_name": "Ankawa Kiosk 5",
+        "branch_name_ar": "كشك عنكاوا 5",
+        "district": "Ankawa",
+        "district_ar": "عنكاوا",
+        "atm_type": "mall_kiosk",
+        "status": "online",
+        "cash_level_pct": 92,
+        "cash_iqd": 132600000,
+        "daily_transactions": 428,
+        "uptime_pct": 98.4,
+        "fault_code": null,
+        "last_refill_date": "2026-06-11",
+        "last_txn_timestamp": "2026-06-14T05:39:01",
+        "install_date": "2026-02-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.996086,
+          36.234804
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-006",
+        "terminal_id": "90388981",
+        "branch_name": "Ankawa Branch 6",
+        "branch_name_ar": "فرع عنكاوا 6",
+        "district": "Ankawa",
+        "district_ar": "عنكاوا",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 67,
+        "cash_iqd": 92850000,
+        "daily_transactions": 473,
+        "uptime_pct": 99.6,
+        "fault_code": null,
+        "last_refill_date": "2026-06-13",
+        "last_txn_timestamp": "2026-06-14T05:51:29",
+        "install_date": "2025-05-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.984326,
+          36.237103
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-007",
+        "terminal_id": "81498611",
+        "branch_name": "Ankawa Standalone 7",
+        "branch_name_ar": "صراف مستقل عنكاوا 7",
+        "district": "Ankawa",
+        "district_ar": "عنكاوا",
+        "atm_type": "standalone",
+        "status": "low_cash",
+        "cash_level_pct": 13,
+        "cash_iqd": 17850000,
+        "daily_transactions": 255,
+        "uptime_pct": 98.9,
+        "fault_code": null,
+        "last_refill_date": "2026-06-08",
+        "last_txn_timestamp": "2026-06-14T05:01:26",
+        "install_date": "2023-11-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.978942,
+          36.247644
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-008",
+        "terminal_id": "51837852",
+        "branch_name": "Ankawa Branch 8",
+        "branch_name_ar": "فرع عنكاوا 8",
+        "district": "Ankawa",
+        "district_ar": "عنكاوا",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 94,
+        "cash_iqd": 133250000,
+        "daily_transactions": 476,
+        "uptime_pct": 98.0,
+        "fault_code": null,
+        "last_refill_date": "2026-06-09",
+        "last_txn_timestamp": "2026-06-14T06:28:25",
+        "install_date": "2023-07-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.988564,
+          36.232111
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-009",
+        "terminal_id": "88979095",
+        "branch_name": "Ankawa Branch 9",
+        "branch_name_ar": "فرع عنكاوا 9",
+        "district": "Ankawa",
+        "district_ar": "عنكاوا",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 57,
+        "cash_iqd": 77550000,
+        "daily_transactions": 366,
+        "uptime_pct": 99.6,
+        "fault_code": null,
+        "last_refill_date": "2026-06-12",
+        "last_txn_timestamp": "2026-06-14T07:58:43",
+        "install_date": "2020-09-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.008403,
+          36.224602
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-010",
+        "terminal_id": "38754377",
+        "branch_name": "Ankawa Standalone 10",
+        "branch_name_ar": "صراف مستقل عنكاوا 10",
+        "district": "Ankawa",
+        "district_ar": "عنكاوا",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 88,
+        "cash_iqd": 122000000,
+        "daily_transactions": 241,
+        "uptime_pct": 99.4,
+        "fault_code": null,
+        "last_refill_date": "2026-06-11",
+        "last_txn_timestamp": "2026-06-14T08:34:18",
+        "install_date": "2021-04-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.990805,
+          36.22252
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-011",
+        "terminal_id": "57553014",
+        "branch_name": "Ankawa Standalone 11",
+        "branch_name_ar": "صراف مستقل عنكاوا 11",
+        "district": "Ankawa",
+        "district_ar": "عنكاوا",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 40,
+        "cash_iqd": 54350000,
+        "daily_transactions": 206,
+        "uptime_pct": 99.4,
+        "fault_code": null,
+        "last_refill_date": "2026-06-13",
+        "last_txn_timestamp": "2026-06-14T08:09:48",
+        "install_date": "2021-02-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.022007,
+          36.274773
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-012",
+        "terminal_id": "28814949",
+        "branch_name": "Italian Village Standalone 1",
+        "branch_name_ar": "صراف مستقل القرية الإيطالية 1",
+        "district": "Italian Village",
+        "district_ar": "القرية الإيطالية",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 37,
+        "cash_iqd": 52400000,
+        "daily_transactions": 180,
+        "uptime_pct": 97.7,
+        "fault_code": null,
+        "last_refill_date": "2026-06-03",
+        "last_txn_timestamp": "2026-06-14T05:25:00",
+        "install_date": "2025-01-28"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.023753,
+          36.27614
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-013",
+        "terminal_id": "41726318",
+        "branch_name": "Italian Village Branch 2",
+        "branch_name_ar": "فرع القرية الإيطالية 2",
+        "district": "Italian Village",
+        "district_ar": "القرية الإيطالية",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 79,
+        "cash_iqd": 117350000,
+        "daily_transactions": 242,
+        "uptime_pct": 98.4,
+        "fault_code": null,
+        "last_refill_date": "2026-06-08",
+        "last_txn_timestamp": "2026-06-14T05:01:10",
+        "install_date": "2021-01-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.032897,
+          36.269746
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-014",
+        "terminal_id": "48285503",
+        "branch_name": "Italian Village Standalone 3",
+        "branch_name_ar": "صراف مستقل القرية الإيطالية 3",
+        "district": "Italian Village",
+        "district_ar": "القرية الإيطالية",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 99,
+        "cash_iqd": 143500000,
+        "daily_transactions": 164,
+        "uptime_pct": 97.9,
+        "fault_code": null,
+        "last_refill_date": "2026-06-10",
+        "last_txn_timestamp": "2026-06-14T08:44:23",
+        "install_date": "2025-06-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.030935,
+          36.241839
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-015",
+        "terminal_id": "52091325",
+        "branch_name": "Dream City Branch 1",
+        "branch_name_ar": "فرع مدينة الأحلام 1",
+        "district": "Dream City",
+        "district_ar": "مدينة الأحلام",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 95,
+        "cash_iqd": 130500000,
+        "daily_transactions": 445,
+        "uptime_pct": 98.7,
+        "fault_code": null,
+        "last_refill_date": "2026-06-01",
+        "last_txn_timestamp": "2026-06-14T08:41:22",
+        "install_date": "2025-05-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.029275,
+          36.237164
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-016",
+        "terminal_id": "41568532",
+        "branch_name": "Dream City Standalone 2",
+        "branch_name_ar": "صراف مستقل مدينة الأحلام 2",
+        "district": "Dream City",
+        "district_ar": "مدينة الأحلام",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 33,
+        "cash_iqd": 47600000,
+        "daily_transactions": 147,
+        "uptime_pct": 99.1,
+        "fault_code": null,
+        "last_refill_date": "2026-06-04",
+        "last_txn_timestamp": "2026-06-14T07:38:01",
+        "install_date": "2023-03-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.041205,
+          36.248558
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-017",
+        "terminal_id": "37415205",
+        "branch_name": "Dream City Standalone 3",
+        "branch_name_ar": "صراف مستقل مدينة الأحلام 3",
+        "district": "Dream City",
+        "district_ar": "مدينة الأحلام",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 44,
+        "cash_iqd": 63850000,
+        "daily_transactions": 116,
+        "uptime_pct": 98.6,
+        "fault_code": null,
+        "last_refill_date": "2026-05-31",
+        "last_txn_timestamp": "2026-06-14T08:56:31",
+        "install_date": "2025-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.048933,
+          36.248183
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-018",
+        "terminal_id": "19832887",
+        "branch_name": "Dream City Standalone 4",
+        "branch_name_ar": "صراف مستقل مدينة الأحلام 4",
+        "district": "Dream City",
+        "district_ar": "مدينة الأحلام",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 72,
+        "cash_iqd": 106700000,
+        "daily_transactions": 102,
+        "uptime_pct": 98.4,
+        "fault_code": null,
+        "last_refill_date": "2026-06-11",
+        "last_txn_timestamp": "2026-06-14T05:25:26",
+        "install_date": "2022-09-24"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.029206,
+          36.24009
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-019",
+        "terminal_id": "92097999",
+        "branch_name": "Dream City Kiosk 5",
+        "branch_name_ar": "كشك مدينة الأحلام 5",
+        "district": "Dream City",
+        "district_ar": "مدينة الأحلام",
+        "atm_type": "mall_kiosk",
+        "status": "online",
+        "cash_level_pct": 98,
+        "cash_iqd": 136700000,
+        "daily_transactions": 369,
+        "uptime_pct": 97.7,
+        "fault_code": null,
+        "last_refill_date": "2026-05-31",
+        "last_txn_timestamp": "2026-06-14T07:51:53",
+        "install_date": "2024-12-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.05634,
+          36.208963
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-020",
+        "terminal_id": "84252420",
+        "branch_name": "100m Ring Road Branch 1",
+        "branch_name_ar": "فرع طريق 100 متر الدائري 1",
+        "district": "100m Ring Road",
+        "district_ar": "طريق 100 متر الدائري",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 71,
+        "cash_iqd": 98000000,
+        "daily_transactions": 674,
+        "uptime_pct": 99.5,
+        "fault_code": null,
+        "last_refill_date": "2026-06-05",
+        "last_txn_timestamp": "2026-06-14T07:54:03",
+        "install_date": "2025-07-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.081252,
+          36.201757
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-021",
+        "terminal_id": "22388090",
+        "branch_name": "100m Ring Road Standalone 2",
+        "branch_name_ar": "صراف مستقل طريق 100 متر الدائري 2",
+        "district": "100m Ring Road",
+        "district_ar": "طريق 100 متر الدائري",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 70,
+        "cash_iqd": 102600000,
+        "daily_transactions": 283,
+        "uptime_pct": 99.9,
+        "fault_code": null,
+        "last_refill_date": "2026-06-11",
+        "last_txn_timestamp": "2026-06-14T07:05:25",
+        "install_date": "2021-04-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.058799,
+          36.190012
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-022",
+        "terminal_id": "85283645",
+        "branch_name": "100m Ring Road Branch 3",
+        "branch_name_ar": "فرع طريق 100 متر الدائري 3",
+        "district": "100m Ring Road",
+        "district_ar": "طريق 100 متر الدائري",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 47,
+        "cash_iqd": 67300000,
+        "daily_transactions": 539,
+        "uptime_pct": 98.9,
+        "fault_code": null,
+        "last_refill_date": "2026-06-11",
+        "last_txn_timestamp": "2026-06-14T08:26:58",
+        "install_date": "2022-09-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.071094,
+          36.176416
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-023",
+        "terminal_id": "58942697",
+        "branch_name": "100m Ring Road Standalone 4",
+        "branch_name_ar": "صراف مستقل طريق 100 متر الدائري 4",
+        "district": "100m Ring Road",
+        "district_ar": "طريق 100 متر الدائري",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 73,
+        "cash_iqd": 100850000,
+        "daily_transactions": 183,
+        "uptime_pct": 99.1,
+        "fault_code": null,
+        "last_refill_date": "2026-06-08",
+        "last_txn_timestamp": "2026-06-14T05:12:05",
+        "install_date": "2021-07-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.054674,
+          36.221014
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-024",
+        "terminal_id": "93303777",
+        "branch_name": "100m Ring Road Standalone 5",
+        "branch_name_ar": "صراف مستقل طريق 100 متر الدائري 5",
+        "district": "100m Ring Road",
+        "district_ar": "طريق 100 متر الدائري",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 48,
+        "cash_iqd": 71850000,
+        "daily_transactions": 165,
+        "uptime_pct": 99.6,
+        "fault_code": null,
+        "last_refill_date": "2026-06-14",
+        "last_txn_timestamp": "2026-06-14T05:50:01",
+        "install_date": "2022-05-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.063563,
+          36.171595
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-025",
+        "terminal_id": "65259205",
+        "branch_name": "100m Ring Road Standalone 6",
+        "branch_name_ar": "صراف مستقل طريق 100 متر الدائري 6",
+        "district": "100m Ring Road",
+        "district_ar": "طريق 100 متر الدائري",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 62,
+        "cash_iqd": 85200000,
+        "daily_transactions": 299,
+        "uptime_pct": 97.8,
+        "fault_code": null,
+        "last_refill_date": "2026-06-01",
+        "last_txn_timestamp": "2026-06-14T05:19:30",
+        "install_date": "2023-08-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.0443,
+          36.212312
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-026",
+        "terminal_id": "36786211",
+        "branch_name": "100m Ring Road Standalone 7",
+        "branch_name_ar": "صراف مستقل طريق 100 متر الدائري 7",
+        "district": "100m Ring Road",
+        "district_ar": "طريق 100 متر الدائري",
+        "atm_type": "standalone",
+        "status": "maintenance",
+        "cash_level_pct": 49,
+        "cash_iqd": 67800000,
+        "daily_transactions": 288,
+        "uptime_pct": 91.4,
+        "fault_code": "PRINTER_OUT",
+        "last_refill_date": "2026-06-10",
+        "last_txn_timestamp": "2026-06-14T05:41:43",
+        "install_date": "2022-03-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.067281,
+          36.176397
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-027",
+        "terminal_id": "96098221",
+        "branch_name": "100m Ring Road Standalone 8",
+        "branch_name_ar": "صراف مستقل طريق 100 متر الدائري 8",
+        "district": "100m Ring Road",
+        "district_ar": "طريق 100 متر الدائري",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 70,
+        "cash_iqd": 104350000,
+        "daily_transactions": 149,
+        "uptime_pct": 99.6,
+        "fault_code": null,
+        "last_refill_date": "2026-06-10",
+        "last_txn_timestamp": "2026-06-14T06:30:44",
+        "install_date": "2025-09-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.056455,
+          36.179464
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-028",
+        "terminal_id": "24549543",
+        "branch_name": "100m Ring Road Standalone 9",
+        "branch_name_ar": "صراف مستقل طريق 100 متر الدائري 9",
+        "district": "100m Ring Road",
+        "district_ar": "طريق 100 متر الدائري",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 83,
+        "cash_iqd": 119600000,
+        "daily_transactions": 250,
+        "uptime_pct": 97.8,
+        "fault_code": null,
+        "last_refill_date": "2026-05-30",
+        "last_txn_timestamp": "2026-06-14T08:10:44",
+        "install_date": "2025-08-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.950962,
+          36.197588
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-029",
+        "terminal_id": "68526649",
+        "branch_name": "60m Road Branch 1",
+        "branch_name_ar": "فرع شارع 60 متر 1",
+        "district": "60m Road",
+        "district_ar": "شارع 60 متر",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 53,
+        "cash_iqd": 74450000,
+        "daily_transactions": 385,
+        "uptime_pct": 99.8,
+        "fault_code": null,
+        "last_refill_date": "2026-05-30",
+        "last_txn_timestamp": "2026-06-14T06:19:40",
+        "install_date": "2024-09-22"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.967113,
+          36.220044
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-030",
+        "terminal_id": "50308572",
+        "branch_name": "60m Road Standalone 2",
+        "branch_name_ar": "صراف مستقل شارع 60 متر 2",
+        "district": "60m Road",
+        "district_ar": "شارع 60 متر",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 65,
+        "cash_iqd": 93150000,
+        "daily_transactions": 169,
+        "uptime_pct": 98.5,
+        "fault_code": null,
+        "last_refill_date": "2026-06-07",
+        "last_txn_timestamp": "2026-06-14T05:47:03",
+        "install_date": "2024-03-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.987262,
+          36.190042
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-031",
+        "terminal_id": "92613013",
+        "branch_name": "60m Road Standalone 3",
+        "branch_name_ar": "صراف مستقل شارع 60 متر 3",
+        "district": "60m Road",
+        "district_ar": "شارع 60 متر",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 66,
+        "cash_iqd": 91950000,
+        "daily_transactions": 230,
+        "uptime_pct": 99.4,
+        "fault_code": null,
+        "last_refill_date": "2026-06-04",
+        "last_txn_timestamp": "2026-06-14T07:36:31",
+        "install_date": "2021-03-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.983615,
+          36.186819
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-032",
+        "terminal_id": "69345683",
+        "branch_name": "60m Road Standalone 4",
+        "branch_name_ar": "صراف مستقل شارع 60 متر 4",
+        "district": "60m Road",
+        "district_ar": "شارع 60 متر",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 49,
+        "cash_iqd": 71000000,
+        "daily_transactions": 192,
+        "uptime_pct": 98.7,
+        "fault_code": null,
+        "last_refill_date": "2026-06-03",
+        "last_txn_timestamp": "2026-06-14T07:33:55",
+        "install_date": "2023-06-28"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.990764,
+          36.204604
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-033",
+        "terminal_id": "51663795",
+        "branch_name": "60m Road Branch 5",
+        "branch_name_ar": "فرع شارع 60 متر 5",
+        "district": "60m Road",
+        "district_ar": "شارع 60 متر",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 59,
+        "cash_iqd": 88350000,
+        "daily_transactions": 662,
+        "uptime_pct": 99.5,
+        "fault_code": null,
+        "last_refill_date": "2026-06-12",
+        "last_txn_timestamp": "2026-06-14T07:12:04",
+        "install_date": "2023-12-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.970043,
+          36.193351
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-034",
+        "terminal_id": "61536717",
+        "branch_name": "60m Road Standalone 6",
+        "branch_name_ar": "صراف مستقل شارع 60 متر 6",
+        "district": "60m Road",
+        "district_ar": "شارع 60 متر",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 28,
+        "cash_iqd": 41550000,
+        "daily_transactions": 147,
+        "uptime_pct": 99.4,
+        "fault_code": null,
+        "last_refill_date": "2026-06-11",
+        "last_txn_timestamp": "2026-06-14T05:33:16",
+        "install_date": "2020-11-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.998047,
+          36.218557
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-035",
+        "terminal_id": "16740197",
+        "branch_name": "60m Road Standalone 7",
+        "branch_name_ar": "صراف مستقل شارع 60 متر 7",
+        "district": "60m Road",
+        "district_ar": "شارع 60 متر",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 45,
+        "cash_iqd": 66150000,
+        "daily_transactions": 290,
+        "uptime_pct": 98.8,
+        "fault_code": null,
+        "last_refill_date": "2026-06-05",
+        "last_txn_timestamp": "2026-06-14T07:37:12",
+        "install_date": "2021-02-28"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.953508,
+          36.212865
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-036",
+        "terminal_id": "92228802",
+        "branch_name": "60m Road Standalone 8",
+        "branch_name_ar": "صراف مستقل شارع 60 متر 8",
+        "district": "60m Road",
+        "district_ar": "شارع 60 متر",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 98,
+        "cash_iqd": 138850000,
+        "daily_transactions": 160,
+        "uptime_pct": 99.3,
+        "fault_code": null,
+        "last_refill_date": "2026-06-06",
+        "last_txn_timestamp": "2026-06-14T07:52:12",
+        "install_date": "2023-05-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.01832,
+          36.206079
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-037",
+        "terminal_id": "95585469",
+        "branch_name": "Bakhtiari Branch 1",
+        "branch_name_ar": "فرع بختياري 1",
+        "district": "Bakhtiari",
+        "district_ar": "بختياري",
+        "atm_type": "branch",
+        "status": "low_cash",
+        "cash_level_pct": 8,
+        "cash_iqd": 11150000,
+        "daily_transactions": 219,
+        "uptime_pct": 98.2,
+        "fault_code": null,
+        "last_refill_date": "2026-06-11",
+        "last_txn_timestamp": "2026-06-14T07:33:40",
+        "install_date": "2025-03-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.037531,
+          36.21142
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-038",
+        "terminal_id": "28572252",
+        "branch_name": "Bakhtiari Branch 2",
+        "branch_name_ar": "فرع بختياري 2",
+        "district": "Bakhtiari",
+        "district_ar": "بختياري",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 55,
+        "cash_iqd": 74800000,
+        "daily_transactions": 304,
+        "uptime_pct": 98.3,
+        "fault_code": null,
+        "last_refill_date": "2026-06-06",
+        "last_txn_timestamp": "2026-06-14T08:43:47",
+        "install_date": "2021-05-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.028002,
+          36.195885
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-039",
+        "terminal_id": "62274692",
+        "branch_name": "Bakhtiari Standalone 3",
+        "branch_name_ar": "صراف مستقل بختياري 3",
+        "district": "Bakhtiari",
+        "district_ar": "بختياري",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 76,
+        "cash_iqd": 108050000,
+        "daily_transactions": 130,
+        "uptime_pct": 98.2,
+        "fault_code": null,
+        "last_refill_date": "2026-06-07",
+        "last_txn_timestamp": "2026-06-14T06:41:13",
+        "install_date": "2023-08-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.042119,
+          36.206516
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-040",
+        "terminal_id": "75529051",
+        "branch_name": "Bakhtiari Branch 4",
+        "branch_name_ar": "فرع بختياري 4",
+        "district": "Bakhtiari",
+        "district_ar": "بختياري",
+        "atm_type": "branch",
+        "status": "low_cash",
+        "cash_level_pct": 10,
+        "cash_iqd": 14500000,
+        "daily_transactions": 404,
+        "uptime_pct": 96.8,
+        "fault_code": null,
+        "last_refill_date": "2026-06-11",
+        "last_txn_timestamp": "2026-06-14T05:03:52",
+        "install_date": "2025-10-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.042966,
+          36.210189
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-041",
+        "terminal_id": "62884503",
+        "branch_name": "Bakhtiari Standalone 5",
+        "branch_name_ar": "صراف مستقل بختياري 5",
+        "district": "Bakhtiari",
+        "district_ar": "بختياري",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 82,
+        "cash_iqd": 112350000,
+        "daily_transactions": 158,
+        "uptime_pct": 97.9,
+        "fault_code": null,
+        "last_refill_date": "2026-06-09",
+        "last_txn_timestamp": "2026-06-14T07:35:47",
+        "install_date": "2021-01-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.029418,
+          36.216688
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-042",
+        "terminal_id": "53868501",
+        "branch_name": "Bakhtiari Branch 6",
+        "branch_name_ar": "فرع بختياري 6",
+        "district": "Bakhtiari",
+        "district_ar": "بختياري",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 81,
+        "cash_iqd": 112400000,
+        "daily_transactions": 220,
+        "uptime_pct": 98.6,
+        "fault_code": null,
+        "last_refill_date": "2026-06-02",
+        "last_txn_timestamp": "2026-06-14T08:45:38",
+        "install_date": "2023-08-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.037866,
+          36.175543
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-043",
+        "terminal_id": "97260863",
+        "branch_name": "Shorish Branch 1",
+        "branch_name_ar": "فرع شورش 1",
+        "district": "Shorish",
+        "district_ar": "شورش",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 31,
+        "cash_iqd": 46250000,
+        "daily_transactions": 251,
+        "uptime_pct": 99.5,
+        "fault_code": null,
+        "last_refill_date": "2026-06-05",
+        "last_txn_timestamp": "2026-06-14T07:57:52",
+        "install_date": "2020-10-24"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.004083,
+          36.17507
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-044",
+        "terminal_id": "99853245",
+        "branch_name": "Shorish Branch 2",
+        "branch_name_ar": "فرع شورش 2",
+        "district": "Shorish",
+        "district_ar": "شورش",
+        "atm_type": "branch",
+        "status": "maintenance",
+        "cash_level_pct": 52,
+        "cash_iqd": 76200000,
+        "daily_transactions": 242,
+        "uptime_pct": 94.2,
+        "fault_code": "DISPENSER_ERR",
+        "last_refill_date": "2026-06-02",
+        "last_txn_timestamp": "2026-06-14T07:39:54",
+        "install_date": "2025-11-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.00898,
+          36.181731
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-045",
+        "terminal_id": "51870192",
+        "branch_name": "Shorish Standalone 3",
+        "branch_name_ar": "صراف مستقل شورش 3",
+        "district": "Shorish",
+        "district_ar": "شورش",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 53,
+        "cash_iqd": 72150000,
+        "daily_transactions": 200,
+        "uptime_pct": 98.1,
+        "fault_code": null,
+        "last_refill_date": "2026-06-03",
+        "last_txn_timestamp": "2026-06-14T05:21:17",
+        "install_date": "2024-10-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.011553,
+          36.175709
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-046",
+        "terminal_id": "85958181",
+        "branch_name": "Shorish Standalone 4",
+        "branch_name_ar": "صراف مستقل شورش 4",
+        "district": "Shorish",
+        "district_ar": "شورش",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 75,
+        "cash_iqd": 102050000,
+        "daily_transactions": 127,
+        "uptime_pct": 97.5,
+        "fault_code": null,
+        "last_refill_date": "2026-06-07",
+        "last_txn_timestamp": "2026-06-14T08:31:33",
+        "install_date": "2022-01-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.027911,
+          36.180044
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-047",
+        "terminal_id": "95306788",
+        "branch_name": "Shorish Standalone 5",
+        "branch_name_ar": "صراف مستقل شورش 5",
+        "district": "Shorish",
+        "district_ar": "شورش",
+        "atm_type": "standalone",
+        "status": "offline",
+        "cash_level_pct": 32,
+        "cash_iqd": 46700000,
+        "daily_transactions": 27,
+        "uptime_pct": 94.6,
+        "fault_code": "COMMS_LOSS",
+        "last_refill_date": "2026-06-06",
+        "last_txn_timestamp": "2026-06-12T16:40:00",
+        "install_date": "2023-05-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.021036,
+          36.162285
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-048",
+        "terminal_id": "21631697",
+        "branch_name": "Shorish Branch 6",
+        "branch_name_ar": "فرع شورش 6",
+        "district": "Shorish",
+        "district_ar": "شورش",
+        "atm_type": "branch",
+        "status": "low_cash",
+        "cash_level_pct": 14,
+        "cash_iqd": 20200000,
+        "daily_transactions": 297,
+        "uptime_pct": 96.5,
+        "fault_code": null,
+        "last_refill_date": "2026-06-06",
+        "last_txn_timestamp": "2026-06-14T08:12:29",
+        "install_date": "2023-09-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.007639,
+          36.177955
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-049",
+        "terminal_id": "57623800",
+        "branch_name": "Setaqan Standalone 1",
+        "branch_name_ar": "صراف مستقل ستقان 1",
+        "district": "Setaqan",
+        "district_ar": "ستقان",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 63,
+        "cash_iqd": 90300000,
+        "daily_transactions": 252,
+        "uptime_pct": 99.8,
+        "fault_code": null,
+        "last_refill_date": "2026-06-13",
+        "last_txn_timestamp": "2026-06-14T05:54:34",
+        "install_date": "2020-08-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.993122,
+          36.17465
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-050",
+        "terminal_id": "84514489",
+        "branch_name": "Setaqan Standalone 2",
+        "branch_name_ar": "صراف مستقل ستقان 2",
+        "district": "Setaqan",
+        "district_ar": "ستقان",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 90,
+        "cash_iqd": 127550000,
+        "daily_transactions": 124,
+        "uptime_pct": 97.7,
+        "fault_code": null,
+        "last_refill_date": "2026-06-10",
+        "last_txn_timestamp": "2026-06-14T06:01:45",
+        "install_date": "2022-09-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.990483,
+          36.181318
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-051",
+        "terminal_id": "99115205",
+        "branch_name": "Setaqan Standalone 3",
+        "branch_name_ar": "صراف مستقل ستقان 3",
+        "district": "Setaqan",
+        "district_ar": "ستقان",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 82,
+        "cash_iqd": 122950000,
+        "daily_transactions": 260,
+        "uptime_pct": 98.3,
+        "fault_code": null,
+        "last_refill_date": "2026-06-02",
+        "last_txn_timestamp": "2026-06-14T07:49:41",
+        "install_date": "2023-04-22"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.005998,
+          36.186792
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-052",
+        "terminal_id": "40942292",
+        "branch_name": "Setaqan Branch 4",
+        "branch_name_ar": "فرع ستقان 4",
+        "district": "Setaqan",
+        "district_ar": "ستقان",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 96,
+        "cash_iqd": 143300000,
+        "daily_transactions": 444,
+        "uptime_pct": 98.0,
+        "fault_code": null,
+        "last_refill_date": "2026-06-02",
+        "last_txn_timestamp": "2026-06-14T07:48:14",
+        "install_date": "2022-12-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.995558,
+          36.188285
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-053",
+        "terminal_id": "23492385",
+        "branch_name": "Setaqan Standalone 5",
+        "branch_name_ar": "صراف مستقل ستقان 5",
+        "district": "Setaqan",
+        "district_ar": "ستقان",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 66,
+        "cash_iqd": 89250000,
+        "daily_transactions": 256,
+        "uptime_pct": 97.8,
+        "fault_code": null,
+        "last_refill_date": "2026-06-14",
+        "last_txn_timestamp": "2026-06-14T06:37:42",
+        "install_date": "2024-09-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.008608,
+          36.176638
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-054",
+        "terminal_id": "95613415",
+        "branch_name": "Setaqan Standalone 6",
+        "branch_name_ar": "صراف مستقل ستقان 6",
+        "district": "Setaqan",
+        "district_ar": "ستقان",
+        "atm_type": "standalone",
+        "status": "maintenance",
+        "cash_level_pct": 93,
+        "cash_iqd": 129500000,
+        "daily_transactions": 242,
+        "uptime_pct": 93.1,
+        "fault_code": "CARD_READER_JAM",
+        "last_refill_date": "2026-06-14",
+        "last_txn_timestamp": "2026-06-14T05:18:30",
+        "install_date": "2024-11-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.998086,
+          36.180496
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-055",
+        "terminal_id": "18770247",
+        "branch_name": "Setaqan Branch 7",
+        "branch_name_ar": "فرع ستقان 7",
+        "district": "Setaqan",
+        "district_ar": "ستقان",
+        "atm_type": "branch",
+        "status": "maintenance",
+        "cash_level_pct": 26,
+        "cash_iqd": 35700000,
+        "daily_transactions": 638,
+        "uptime_pct": 96.6,
+        "fault_code": "DISPENSER_ERR",
+        "last_refill_date": "2026-06-11",
+        "last_txn_timestamp": "2026-06-14T06:36:12",
+        "install_date": "2021-06-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.010818,
+          36.286961
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-056",
+        "terminal_id": "91378577",
+        "branch_name": "Khanzad Standalone 1",
+        "branch_name_ar": "صراف مستقل خانزاد 1",
+        "district": "Khanzad",
+        "district_ar": "خانزاد",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 76,
+        "cash_iqd": 107750000,
+        "daily_transactions": 153,
+        "uptime_pct": 98.2,
+        "fault_code": null,
+        "last_refill_date": "2026-06-04",
+        "last_txn_timestamp": "2026-06-14T07:40:24",
+        "install_date": "2025-06-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.008561,
+          36.29532
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-057",
+        "terminal_id": "91823275",
+        "branch_name": "Khanzad Standalone 2",
+        "branch_name_ar": "صراف مستقل خانزاد 2",
+        "district": "Khanzad",
+        "district_ar": "خانزاد",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 55,
+        "cash_iqd": 76450000,
+        "daily_transactions": 60,
+        "uptime_pct": 97.9,
+        "fault_code": null,
+        "last_refill_date": "2026-06-11",
+        "last_txn_timestamp": "2026-06-14T08:39:50",
+        "install_date": "2026-02-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.003596,
+          36.314472
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-058",
+        "terminal_id": "64830300",
+        "branch_name": "Khanzad Standalone 3",
+        "branch_name_ar": "صراف مستقل خانزاد 3",
+        "district": "Khanzad",
+        "district_ar": "خانزاد",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 57,
+        "cash_iqd": 79400000,
+        "daily_transactions": 112,
+        "uptime_pct": 99.2,
+        "fault_code": null,
+        "last_refill_date": "2026-06-07",
+        "last_txn_timestamp": "2026-06-14T06:03:46",
+        "install_date": "2023-02-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.055538,
+          36.260444
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-059",
+        "terminal_id": "93893865",
+        "branch_name": "English Village Standalone 1",
+        "branch_name_ar": "صراف مستقل القرية الإنجليزية 1",
+        "district": "English Village",
+        "district_ar": "القرية الإنجليزية",
+        "atm_type": "standalone",
+        "status": "maintenance",
+        "cash_level_pct": 34,
+        "cash_iqd": 48700000,
+        "daily_transactions": 78,
+        "uptime_pct": 96.4,
+        "fault_code": "CARD_READER_JAM",
+        "last_refill_date": "2026-06-13",
+        "last_txn_timestamp": "2026-06-14T08:16:10",
+        "install_date": "2022-09-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.049779,
+          36.259286
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-060",
+        "terminal_id": "89865458",
+        "branch_name": "English Village Standalone 2",
+        "branch_name_ar": "صراف مستقل القرية الإنجليزية 2",
+        "district": "English Village",
+        "district_ar": "القرية الإنجليزية",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 43,
+        "cash_iqd": 61050000,
+        "daily_transactions": 117,
+        "uptime_pct": 99.2,
+        "fault_code": null,
+        "last_refill_date": "2026-06-09",
+        "last_txn_timestamp": "2026-06-14T06:40:29",
+        "install_date": "2021-03-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.050879,
+          36.242662
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-061",
+        "terminal_id": "20796722",
+        "branch_name": "English Village Standalone 3",
+        "branch_name_ar": "صراف مستقل القرية الإنجليزية 3",
+        "district": "English Village",
+        "district_ar": "القرية الإنجليزية",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 60,
+        "cash_iqd": 81250000,
+        "daily_transactions": 98,
+        "uptime_pct": 99.8,
+        "fault_code": null,
+        "last_refill_date": "2026-05-31",
+        "last_txn_timestamp": "2026-06-14T06:28:59",
+        "install_date": "2023-02-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.041527,
+          36.253594
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-062",
+        "terminal_id": "87342561",
+        "branch_name": "English Village Branch 4",
+        "branch_name_ar": "فرع القرية الإنجليزية 4",
+        "district": "English Village",
+        "district_ar": "القرية الإنجليزية",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 84,
+        "cash_iqd": 124950000,
+        "daily_transactions": 246,
+        "uptime_pct": 99.9,
+        "fault_code": null,
+        "last_refill_date": "2026-06-07",
+        "last_txn_timestamp": "2026-06-14T05:30:29",
+        "install_date": "2025-02-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.057053,
+          36.207676
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-063",
+        "terminal_id": "73083727",
+        "branch_name": "Naznaz Branch 1",
+        "branch_name_ar": "فرع نازناز 1",
+        "district": "Naznaz",
+        "district_ar": "نازناز",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 48,
+        "cash_iqd": 67150000,
+        "daily_transactions": 377,
+        "uptime_pct": 98.7,
+        "fault_code": null,
+        "last_refill_date": "2026-06-03",
+        "last_txn_timestamp": "2026-06-14T05:30:12",
+        "install_date": "2025-09-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.068679,
+          36.219839
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-064",
+        "terminal_id": "71045700",
+        "branch_name": "Naznaz Branch 2",
+        "branch_name_ar": "فرع نازناز 2",
+        "district": "Naznaz",
+        "district_ar": "نازناز",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 79,
+        "cash_iqd": 116900000,
+        "daily_transactions": 411,
+        "uptime_pct": 99.9,
+        "fault_code": null,
+        "last_refill_date": "2026-06-03",
+        "last_txn_timestamp": "2026-06-14T07:00:34",
+        "install_date": "2025-07-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.047944,
+          36.215108
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-065",
+        "terminal_id": "35176902",
+        "branch_name": "Naznaz Standalone 3",
+        "branch_name_ar": "صراف مستقل نازناز 3",
+        "district": "Naznaz",
+        "district_ar": "نازناز",
+        "atm_type": "standalone",
+        "status": "offline",
+        "cash_level_pct": 66,
+        "cash_iqd": 96600000,
+        "daily_transactions": 15,
+        "uptime_pct": 90.7,
+        "fault_code": "CARD_READER_JAM",
+        "last_refill_date": "2026-05-30",
+        "last_txn_timestamp": "2026-06-11T12:53:00",
+        "install_date": "2025-10-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.066744,
+          36.220938
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-066",
+        "terminal_id": "94560158",
+        "branch_name": "Naznaz Standalone 4",
+        "branch_name_ar": "صراف مستقل نازناز 4",
+        "district": "Naznaz",
+        "district_ar": "نازناز",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 98,
+        "cash_iqd": 132500000,
+        "daily_transactions": 144,
+        "uptime_pct": 97.7,
+        "fault_code": null,
+        "last_refill_date": "2026-06-01",
+        "last_txn_timestamp": "2026-06-14T07:00:53",
+        "install_date": "2024-05-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.059339,
+          36.207488
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-067",
+        "terminal_id": "76890827",
+        "branch_name": "Naznaz Standalone 5",
+        "branch_name_ar": "صراف مستقل نازناز 5",
+        "district": "Naznaz",
+        "district_ar": "نازناز",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 81,
+        "cash_iqd": 119500000,
+        "daily_transactions": 160,
+        "uptime_pct": 98.1,
+        "fault_code": null,
+        "last_refill_date": "2026-06-06",
+        "last_txn_timestamp": "2026-06-14T07:20:48",
+        "install_date": "2024-08-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.993669,
+          36.23137
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-068",
+        "terminal_id": "19369750",
+        "branch_name": "Family Mall / Majidi Mall area Standalone 1",
+        "branch_name_ar": "صراف مستقل منطقة فاميلي مول / مجيدي مول 1",
+        "district": "Family Mall / Majidi Mall area",
+        "district_ar": "منطقة فاميلي مول / مجيدي مول",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 92,
+        "cash_iqd": 127900000,
+        "daily_transactions": 120,
+        "uptime_pct": 98.2,
+        "fault_code": null,
+        "last_refill_date": "2026-06-09",
+        "last_txn_timestamp": "2026-06-14T06:30:18",
+        "install_date": "2020-08-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.002093,
+          36.233843
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-069",
+        "terminal_id": "29944139",
+        "branch_name": "Family Mall / Majidi Mall area Standalone 2",
+        "branch_name_ar": "صراف مستقل منطقة فاميلي مول / مجيدي مول 2",
+        "district": "Family Mall / Majidi Mall area",
+        "district_ar": "منطقة فاميلي مول / مجيدي مول",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 97,
+        "cash_iqd": 136450000,
+        "daily_transactions": 202,
+        "uptime_pct": 99.6,
+        "fault_code": null,
+        "last_refill_date": "2026-06-03",
+        "last_txn_timestamp": "2026-06-14T06:32:36",
+        "install_date": "2023-07-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.004198,
+          36.210504
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-070",
+        "terminal_id": "65133300",
+        "branch_name": "Family Mall / Majidi Mall area Branch 3",
+        "branch_name_ar": "فرع منطقة فاميلي مول / مجيدي مول 3",
+        "district": "Family Mall / Majidi Mall area",
+        "district_ar": "منطقة فاميلي مول / مجيدي مول",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 76,
+        "cash_iqd": 107000000,
+        "daily_transactions": 689,
+        "uptime_pct": 99.4,
+        "fault_code": null,
+        "last_refill_date": "2026-06-04",
+        "last_txn_timestamp": "2026-06-14T06:52:58",
+        "install_date": "2024-09-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.018328,
+          36.229531
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-071",
+        "terminal_id": "77416376",
+        "branch_name": "Family Mall Kiosk",
+        "branch_name_ar": "كشك فاميلي مول",
+        "district": "Family Mall / Majidi Mall area",
+        "district_ar": "منطقة فاميلي مول / مجيدي مول",
+        "atm_type": "mall_kiosk",
+        "status": "online",
+        "cash_level_pct": 84,
+        "cash_iqd": 114650000,
+        "daily_transactions": 583,
+        "uptime_pct": 97.5,
+        "fault_code": null,
+        "last_refill_date": "2026-06-11",
+        "last_txn_timestamp": "2026-06-14T05:16:19",
+        "install_date": "2024-05-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.998578,
+          36.237608
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-072",
+        "terminal_id": "20043277",
+        "branch_name": "Majidi Mall Kiosk",
+        "branch_name_ar": "كشك مجيدي مول",
+        "district": "Family Mall / Majidi Mall area",
+        "district_ar": "منطقة فاميلي مول / مجيدي مول",
+        "atm_type": "mall_kiosk",
+        "status": "online",
+        "cash_level_pct": 78,
+        "cash_iqd": 112900000,
+        "daily_transactions": 518,
+        "uptime_pct": 99.5,
+        "fault_code": null,
+        "last_refill_date": "2026-05-31",
+        "last_txn_timestamp": "2026-06-14T07:21:40",
+        "install_date": "2020-08-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.005439,
+          36.220875
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-073",
+        "terminal_id": "82613940",
+        "branch_name": "Family Mall / Majidi Mall area Branch 6",
+        "branch_name_ar": "فرع منطقة فاميلي مول / مجيدي مول 6",
+        "district": "Family Mall / Majidi Mall area",
+        "district_ar": "منطقة فاميلي مول / مجيدي مول",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 64,
+        "cash_iqd": 96000000,
+        "daily_transactions": 396,
+        "uptime_pct": 98.5,
+        "fault_code": null,
+        "last_refill_date": "2026-06-12",
+        "last_txn_timestamp": "2026-06-14T05:58:05",
+        "install_date": "2024-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.019788,
+          36.225611
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-074",
+        "terminal_id": "69549527",
+        "branch_name": "Family Mall / Majidi Mall area Branch 7",
+        "branch_name_ar": "فرع منطقة فاميلي مول / مجيدي مول 7",
+        "district": "Family Mall / Majidi Mall area",
+        "district_ar": "منطقة فاميلي مول / مجيدي مول",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 69,
+        "cash_iqd": 101400000,
+        "daily_transactions": 500,
+        "uptime_pct": 98.4,
+        "fault_code": null,
+        "last_refill_date": "2026-06-08",
+        "last_txn_timestamp": "2026-06-14T07:56:27",
+        "install_date": "2021-07-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.012858,
+          36.230156
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-075",
+        "terminal_id": "85957578",
+        "branch_name": "Family Mall Kiosk",
+        "branch_name_ar": "كشك فاميلي مول",
+        "district": "Family Mall / Majidi Mall area",
+        "district_ar": "منطقة فاميلي مول / مجيدي مول",
+        "atm_type": "mall_kiosk",
+        "status": "online",
+        "cash_level_pct": 76,
+        "cash_iqd": 109650000,
+        "daily_transactions": 473,
+        "uptime_pct": 98.7,
+        "fault_code": null,
+        "last_refill_date": "2026-06-05",
+        "last_txn_timestamp": "2026-06-14T07:59:31",
+        "install_date": "2023-04-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.009654,
+          36.222514
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-076",
+        "terminal_id": "71682508",
+        "branch_name": "Family Mall / Majidi Mall area Standalone 9",
+        "branch_name_ar": "صراف مستقل منطقة فاميلي مول / مجيدي مول 9",
+        "district": "Family Mall / Majidi Mall area",
+        "district_ar": "منطقة فاميلي مول / مجيدي مول",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 64,
+        "cash_iqd": 92900000,
+        "daily_transactions": 160,
+        "uptime_pct": 97.7,
+        "fault_code": null,
+        "last_refill_date": "2026-06-08",
+        "last_txn_timestamp": "2026-06-14T07:42:20",
+        "install_date": "2021-05-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.020017,
+          36.223965
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-077",
+        "terminal_id": "43567615",
+        "branch_name": "Majidi Mall Kiosk",
+        "branch_name_ar": "كشك مجيدي مول",
+        "district": "Family Mall / Majidi Mall area",
+        "district_ar": "منطقة فاميلي مول / مجيدي مول",
+        "atm_type": "mall_kiosk",
+        "status": "online",
+        "cash_level_pct": 89,
+        "cash_iqd": 121550000,
+        "daily_transactions": 545,
+        "uptime_pct": 98.9,
+        "fault_code": null,
+        "last_refill_date": "2026-06-05",
+        "last_txn_timestamp": "2026-06-14T05:59:42",
+        "install_date": "2025-11-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.010193,
+          36.222902
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-078",
+        "terminal_id": "98346110",
+        "branch_name": "Family Mall / Majidi Mall area Standalone 11",
+        "branch_name_ar": "صراف مستقل منطقة فاميلي مول / مجيدي مول 11",
+        "district": "Family Mall / Majidi Mall area",
+        "district_ar": "منطقة فاميلي مول / مجيدي مول",
+        "atm_type": "standalone",
+        "status": "maintenance",
+        "cash_level_pct": 26,
+        "cash_iqd": 38650000,
+        "daily_transactions": 247,
+        "uptime_pct": 95.8,
+        "fault_code": "PRINTER_OUT",
+        "last_refill_date": "2026-06-02",
+        "last_txn_timestamp": "2026-06-14T06:23:09",
+        "install_date": "2022-03-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.002075,
+          36.212472
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-079",
+        "terminal_id": "39394291",
+        "branch_name": "Tablo Mall Kiosk",
+        "branch_name_ar": "كشك تابلو مول",
+        "district": "Family Mall / Majidi Mall area",
+        "district_ar": "منطقة فاميلي مول / مجيدي مول",
+        "atm_type": "mall_kiosk",
+        "status": "online",
+        "cash_level_pct": 45,
+        "cash_iqd": 65000000,
+        "daily_transactions": 671,
+        "uptime_pct": 99.1,
+        "fault_code": null,
+        "last_refill_date": "2026-06-09",
+        "last_txn_timestamp": "2026-06-14T08:50:23",
+        "install_date": "2022-01-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.008828,
+          36.215158
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-080",
+        "terminal_id": "27637794",
+        "branch_name": "Family Mall / Majidi Mall area Branch 13",
+        "branch_name_ar": "فرع منطقة فاميلي مول / مجيدي مول 13",
+        "district": "Family Mall / Majidi Mall area",
+        "district_ar": "منطقة فاميلي مول / مجيدي مول",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 50,
+        "cash_iqd": 69000000,
+        "daily_transactions": 626,
+        "uptime_pct": 99.6,
+        "fault_code": null,
+        "last_refill_date": "2026-06-08",
+        "last_txn_timestamp": "2026-06-14T06:50:02",
+        "install_date": "2023-01-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.997349,
+          36.192222
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-081",
+        "terminal_id": "32084778",
+        "branch_name": "Citadel / Qaysari Bazaar core Branch 1",
+        "branch_name_ar": "فرع القلعة / سوق القيصرية 1",
+        "district": "Citadel / Qaysari Bazaar core",
+        "district_ar": "القلعة / سوق القيصرية",
+        "atm_type": "branch",
+        "status": "low_cash",
+        "cash_level_pct": 17,
+        "cash_iqd": 23700000,
+        "daily_transactions": 523,
+        "uptime_pct": 98.6,
+        "fault_code": null,
+        "last_refill_date": "2026-06-07",
+        "last_txn_timestamp": "2026-06-14T08:22:12",
+        "install_date": "2023-08-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.001433,
+          36.198371
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-082",
+        "terminal_id": "63339667",
+        "branch_name": "Citadel / Qaysari Bazaar core Kiosk 2",
+        "branch_name_ar": "كشك القلعة / سوق القيصرية 2",
+        "district": "Citadel / Qaysari Bazaar core",
+        "district_ar": "القلعة / سوق القيصرية",
+        "atm_type": "mall_kiosk",
+        "status": "online",
+        "cash_level_pct": 78,
+        "cash_iqd": 105450000,
+        "daily_transactions": 624,
+        "uptime_pct": 97.8,
+        "fault_code": null,
+        "last_refill_date": "2026-06-08",
+        "last_txn_timestamp": "2026-06-14T05:47:17",
+        "install_date": "2023-03-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.002022,
+          36.197366
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-083",
+        "terminal_id": "88458327",
+        "branch_name": "Citadel / Qaysari Bazaar core Branch 3",
+        "branch_name_ar": "فرع القلعة / سوق القيصرية 3",
+        "district": "Citadel / Qaysari Bazaar core",
+        "district_ar": "القلعة / سوق القيصرية",
+        "atm_type": "branch",
+        "status": "low_cash",
+        "cash_level_pct": 15,
+        "cash_iqd": 20800000,
+        "daily_transactions": 362,
+        "uptime_pct": 97.8,
+        "fault_code": null,
+        "last_refill_date": "2026-06-05",
+        "last_txn_timestamp": "2026-06-14T05:04:21",
+        "install_date": "2023-08-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.019611,
+          36.18579
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-084",
+        "terminal_id": "96926431",
+        "branch_name": "Citadel / Qaysari Bazaar core Branch 4",
+        "branch_name_ar": "فرع القلعة / سوق القيصرية 4",
+        "district": "Citadel / Qaysari Bazaar core",
+        "district_ar": "القلعة / سوق القيصرية",
+        "atm_type": "branch",
+        "status": "low_cash",
+        "cash_level_pct": 9,
+        "cash_iqd": 13050000,
+        "daily_transactions": 409,
+        "uptime_pct": 95.6,
+        "fault_code": null,
+        "last_refill_date": "2026-06-14",
+        "last_txn_timestamp": "2026-06-14T06:52:53",
+        "install_date": "2025-01-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.004688,
+          36.192248
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-085",
+        "terminal_id": "41514326",
+        "branch_name": "Citadel / Qaysari Bazaar core Standalone 5",
+        "branch_name_ar": "صراف مستقل القلعة / سوق القيصرية 5",
+        "district": "Citadel / Qaysari Bazaar core",
+        "district_ar": "القلعة / سوق القيصرية",
+        "atm_type": "standalone",
+        "status": "online",
+        "cash_level_pct": 97,
+        "cash_iqd": 137050000,
+        "daily_transactions": 159,
+        "uptime_pct": 99.6,
+        "fault_code": null,
+        "last_refill_date": "2026-06-04",
+        "last_txn_timestamp": "2026-06-14T05:25:29",
+        "install_date": "2021-07-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.001779,
+          36.193401
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-086",
+        "terminal_id": "47546086",
+        "branch_name": "Citadel / Qaysari Bazaar core Branch 6",
+        "branch_name_ar": "فرع القلعة / سوق القيصرية 6",
+        "district": "Citadel / Qaysari Bazaar core",
+        "district_ar": "القلعة / سوق القيصرية",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 58,
+        "cash_iqd": 85750000,
+        "daily_transactions": 400,
+        "uptime_pct": 99.9,
+        "fault_code": null,
+        "last_refill_date": "2026-06-08",
+        "last_txn_timestamp": "2026-06-14T05:08:19",
+        "install_date": "2022-02-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.013588,
+          36.194383
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-087",
+        "terminal_id": "18126895",
+        "branch_name": "Citadel / Qaysari Bazaar core Branch 7",
+        "branch_name_ar": "فرع القلعة / سوق القيصرية 7",
+        "district": "Citadel / Qaysari Bazaar core",
+        "district_ar": "القلعة / سوق القيصرية",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 86,
+        "cash_iqd": 117300000,
+        "daily_transactions": 458,
+        "uptime_pct": 99.0,
+        "fault_code": null,
+        "last_refill_date": "2026-06-05",
+        "last_txn_timestamp": "2026-06-14T08:46:10",
+        "install_date": "2022-05-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.012691,
+          36.200349
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-088",
+        "terminal_id": "42691263",
+        "branch_name": "Citadel / Qaysari Bazaar core Kiosk 8",
+        "branch_name_ar": "كشك القلعة / سوق القيصرية 8",
+        "district": "Citadel / Qaysari Bazaar core",
+        "district_ar": "القلعة / سوق القيصرية",
+        "atm_type": "mall_kiosk",
+        "status": "offline",
+        "cash_level_pct": 80,
+        "cash_iqd": 110500000,
+        "daily_transactions": 139,
+        "uptime_pct": 91.2,
+        "fault_code": "COMMS_LOSS",
+        "last_refill_date": "2026-06-01",
+        "last_txn_timestamp": "2026-06-14T02:43:00",
+        "install_date": "2024-07-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.0186,
+          36.197278
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-089",
+        "terminal_id": "27447248",
+        "branch_name": "Citadel / Qaysari Bazaar core Standalone 9",
+        "branch_name_ar": "صراف مستقل القلعة / سوق القيصرية 9",
+        "district": "Citadel / Qaysari Bazaar core",
+        "district_ar": "القلعة / سوق القيصرية",
+        "atm_type": "standalone",
+        "status": "low_cash",
+        "cash_level_pct": 18,
+        "cash_iqd": 24350000,
+        "daily_transactions": 123,
+        "uptime_pct": 96.6,
+        "fault_code": null,
+        "last_refill_date": "2026-06-02",
+        "last_txn_timestamp": "2026-06-14T06:28:40",
+        "install_date": "2025-12-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.005219,
+          36.192941
+        ]
+      },
+      "properties": {
+        "atm_id": "ERB-ATM-090",
+        "terminal_id": "33386929",
+        "branch_name": "Citadel / Qaysari Bazaar core Branch 10",
+        "branch_name_ar": "فرع القلعة / سوق القيصرية 10",
+        "district": "Citadel / Qaysari Bazaar core",
+        "district_ar": "القلعة / سوق القيصرية",
+        "atm_type": "branch",
+        "status": "online",
+        "cash_level_pct": 42,
+        "cash_iqd": 61400000,
+        "daily_transactions": 593,
+        "uptime_pct": 98.6,
+        "fault_code": null,
+        "last_refill_date": "2026-06-08",
+        "last_txn_timestamp": "2026-06-14T06:27:54",
+        "install_date": "2021-01-20"
+      }
+    }
+  ]
+}

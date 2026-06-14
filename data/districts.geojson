@@ -1,0 +1,629 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.016667,
+              36.24115
+            ],
+            [
+              43.999342,
+              36.255218
+            ],
+            [
+              43.975675,
+              36.250069
+            ],
+            [
+              43.969333,
+              36.23085
+            ],
+            [
+              43.986658,
+              36.216782
+            ],
+            [
+              44.010325,
+              36.221931
+            ],
+            [
+              44.016667,
+              36.24115
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "key": "ankawa",
+        "district": "Ankawa",
+        "district_ar": "عنكاوا",
+        "population": 60000,
+        "atm_count": 11,
+        "atms_per_10k": 1.83,
+        "center_lat": 36.236,
+        "center_lng": 43.993
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.032762,
+              36.272341
+            ],
+            [
+              44.024884,
+              36.278736
+            ],
+            [
+              44.014121,
+              36.276395
+            ],
+            [
+              44.011238,
+              36.267659
+            ],
+            [
+              44.019116,
+              36.261264
+            ],
+            [
+              44.029879,
+              36.263605
+            ],
+            [
+              44.032762,
+              36.272341
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "key": "italian",
+        "district": "Italian Village",
+        "district_ar": "القرية الإيطالية",
+        "population": 8000,
+        "atm_count": 3,
+        "atms_per_10k": 3.75,
+        "center_lat": 36.27,
+        "center_lng": 44.022
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.055986,
+              36.245043
+            ],
+            [
+              44.045748,
+              36.253356
+            ],
+            [
+              44.031762,
+              36.250313
+            ],
+            [
+              44.028014,
+              36.238957
+            ],
+            [
+              44.038252,
+              36.230644
+            ],
+            [
+              44.052238,
+              36.233687
+            ],
+            [
+              44.055986,
+              36.245043
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "key": "dream",
+        "district": "Dream City",
+        "district_ar": "مدينة الأحلام",
+        "population": 15000,
+        "atm_count": 5,
+        "atms_per_10k": 3.33,
+        "center_lat": 36.242,
+        "center_lng": 44.042
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.084256,
+              36.202022
+            ],
+            [
+              44.060643,
+              36.221207
+            ],
+            [
+              44.028387,
+              36.214185
+            ],
+            [
+              44.019744,
+              36.187978
+            ],
+            [
+              44.043357,
+              36.168793
+            ],
+            [
+              44.075613,
+              36.175815
+            ],
+            [
+              44.084256,
+              36.202022
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "key": "ring100",
+        "district": "100m Ring Road",
+        "district_ar": "طريق 100 متر الدائري",
+        "population": 90000,
+        "atm_count": 9,
+        "atms_per_10k": 1.0,
+        "center_lat": 36.195,
+        "center_lng": 44.052
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.005958,
+              36.209086
+            ],
+            [
+              43.985491,
+              36.225712
+            ],
+            [
+              43.957533,
+              36.219627
+            ],
+            [
+              43.950042,
+              36.196914
+            ],
+            [
+              43.970509,
+              36.180288
+            ],
+            [
+              43.998467,
+              36.186373
+            ],
+            [
+              44.005958,
+              36.209086
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "key": "road60",
+        "district": "60m Road",
+        "district_ar": "شارع 60 متر",
+        "population": 70000,
+        "atm_count": 8,
+        "atms_per_10k": 1.14,
+        "center_lat": 36.203,
+        "center_lng": 43.978
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.047055,
+              36.208277
+            ],
+            [
+              44.036034,
+              36.21723
+            ],
+            [
+              44.020979,
+              36.213953
+            ],
+            [
+              44.016945,
+              36.201723
+            ],
+            [
+              44.027966,
+              36.19277
+            ],
+            [
+              44.043021,
+              36.196047
+            ],
+            [
+              44.047055,
+              36.208277
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "key": "bakhtiari",
+        "district": "Bakhtiari",
+        "district_ar": "بختياري",
+        "population": 45000,
+        "atm_count": 6,
+        "atms_per_10k": 1.33,
+        "center_lat": 36.205,
+        "center_lng": 44.032
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.038198,
+              36.175745
+            ],
+            [
+              44.025608,
+              36.185977
+            ],
+            [
+              44.00841,
+              36.182232
+            ],
+            [
+              44.003802,
+              36.168255
+            ],
+            [
+              44.016392,
+              36.158023
+            ],
+            [
+              44.03359,
+              36.161768
+            ],
+            [
+              44.038198,
+              36.175745
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "key": "shorish",
+        "district": "Shorish",
+        "district_ar": "شورش",
+        "population": 55000,
+        "atm_count": 6,
+        "atms_per_10k": 1.09,
+        "center_lat": 36.172,
+        "center_lng": 44.021
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.016051,
+              36.186277
+            ],
+            [
+              44.005033,
+              36.19523
+            ],
+            [
+              43.989982,
+              36.191953
+            ],
+            [
+              43.985949,
+              36.179723
+            ],
+            [
+              43.996967,
+              36.17077
+            ],
+            [
+              44.012018,
+              36.174047
+            ],
+            [
+              44.016051,
+              36.186277
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "key": "setaqan",
+        "district": "Setaqan",
+        "district_ar": "ستقان",
+        "population": 40000,
+        "atm_count": 7,
+        "atms_per_10k": 1.75,
+        "center_lat": 36.183,
+        "center_lng": 44.001
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.029533,
+              36.305681
+            ],
+            [
+              44.01377,
+              36.318471
+            ],
+            [
+              43.992237,
+              36.31379
+            ],
+            [
+              43.986467,
+              36.296319
+            ],
+            [
+              44.00223,
+              36.283529
+            ],
+            [
+              44.023763,
+              36.28821
+            ],
+            [
+              44.029533,
+              36.305681
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "key": "khanzad",
+        "district": "Khanzad",
+        "district_ar": "خانزاد",
+        "population": 25000,
+        "atm_count": 3,
+        "atms_per_10k": 1.2,
+        "center_lat": 36.301,
+        "center_lng": 44.008
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.063836,
+              36.254575
+            ],
+            [
+              44.055171,
+              36.261609
+            ],
+            [
+              44.043336,
+              36.259034
+            ],
+            [
+              44.040164,
+              36.249425
+            ],
+            [
+              44.048829,
+              36.242391
+            ],
+            [
+              44.060664,
+              36.244966
+            ],
+            [
+              44.063836,
+              36.254575
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "key": "english",
+        "district": "English Village",
+        "district_ar": "القرية الإنجليزية",
+        "population": 9000,
+        "atm_count": 4,
+        "atms_per_10k": 4.44,
+        "center_lat": 36.252,
+        "center_lng": 44.052
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.079208,
+              36.218745
+            ],
+            [
+              44.066611,
+              36.228977
+            ],
+            [
+              44.049403,
+              36.225232
+            ],
+            [
+              44.044792,
+              36.211255
+            ],
+            [
+              44.057389,
+              36.201023
+            ],
+            [
+              44.074597,
+              36.204768
+            ],
+            [
+              44.079208,
+              36.218745
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "key": "naznaz",
+        "district": "Naznaz",
+        "district_ar": "نازناز",
+        "population": 35000,
+        "atm_count": 5,
+        "atms_per_10k": 1.43,
+        "center_lat": 36.215,
+        "center_lng": 44.062
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.028361,
+              36.228213
+            ],
+            [
+              44.014188,
+              36.239724
+            ],
+            [
+              43.994827,
+              36.235511
+            ],
+            [
+              43.989639,
+              36.219787
+            ],
+            [
+              44.003812,
+              36.208276
+            ],
+            [
+              44.023173,
+              36.212489
+            ],
+            [
+              44.028361,
+              36.228213
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "key": "family",
+        "district": "Family Mall / Majidi Mall area",
+        "district_ar": "منطقة فاميلي مول / مجيدي مول",
+        "population": 50000,
+        "atm_count": 13,
+        "atms_per_10k": 2.6,
+        "center_lat": 36.224,
+        "center_lng": 44.009
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.022302,
+              36.193909
+            ],
+            [
+              44.012857,
+              36.201583
+            ],
+            [
+              43.999955,
+              36.198774
+            ],
+            [
+              43.996498,
+              36.188291
+            ],
+            [
+              44.005943,
+              36.180617
+            ],
+            [
+              44.018845,
+              36.183426
+            ],
+            [
+              44.022302,
+              36.193909
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "key": "citadel",
+        "district": "Citadel / Qaysari Bazaar core",
+        "district_ar": "القلعة / سوق القيصرية",
+        "population": 30000,
+        "atm_count": 10,
+        "atms_per_10k": 3.33,
+        "center_lat": 36.1911,
+        "center_lng": 44.0094
+      }
+    }
+  ]
+}

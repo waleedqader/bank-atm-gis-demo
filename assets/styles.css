@@ -1,0 +1,181 @@
+/* =========================================================================
+   styles.css — custom styling on top of Tailwind CDN.
+   Banking palette: slate + professional blue, soft shadows.
+   ========================================================================= */
+:root {
+  --bank-navy: #1e3a5f;
+  --bank-blue: #2563eb;
+  --bank-blue-dark: #1d4ed8;
+  --slate-50: #f8fafc;
+  --slate-100: #f1f5f9;
+  --slate-200: #e2e8f0;
+  --slate-500: #64748b;
+  --slate-700: #334155;
+  --slate-900: #0f172a;
+
+  --st-online: #16a34a;
+  --st-offline: #dc2626;
+  --st-low_cash: #f59e0b;
+  --st-maintenance: #6b7280;
+}
+
+* { -webkit-font-smoothing: antialiased; }
+
+body {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: var(--slate-100);
+  color: var(--slate-900);
+}
+body[dir="rtl"] {
+  font-family: "Cairo", "Tahoma", "Segoe UI", sans-serif;
+}
+
+/* ---- Top bar ---------------------------------------------------------- */
+.topbar {
+  background: linear-gradient(120deg, var(--bank-navy) 0%, #16304f 100%);
+}
+
+/* Demo badge */
+.demo-badge {
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid rgba(245, 158, 11, 0.5);
+  color: #fcd34d;
+}
+
+/* LIVE pulsing indicator */
+.live-dot {
+  width: 9px; height: 9px; border-radius: 9999px; background: #22c55e;
+  box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+  animation: pulse 1.6s infinite;
+}
+@keyframes pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(34,197,94,.7); }
+  70%  { box-shadow: 0 0 0 8px rgba(34,197,94,0); }
+  100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
+}
+
+/* ---- Tabs ------------------------------------------------------------- */
+.tab-btn {
+  position: relative;
+  padding: .85rem 1.1rem;
+  font-weight: 600;
+  color: var(--slate-500);
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+  transition: color .15s, border-color .15s;
+}
+.tab-btn:hover { color: var(--bank-blue); }
+.tab-btn.active { color: var(--bank-navy); border-bottom-color: var(--bank-blue); }
+
+/* ---- Cards ------------------------------------------------------------ */
+.card {
+  background: #fff;
+  border: 1px solid var(--slate-200);
+  border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(15,23,42,.04), 0 8px 24px -16px rgba(15,23,42,.25);
+}
+
+.kpi-card { padding: 1rem 1.15rem; }
+.kpi-value { font-size: 1.6rem; font-weight: 800; letter-spacing: -.02em; }
+.kpi-label { font-size: .72rem; font-weight: 600; text-transform: uppercase;
+             letter-spacing: .04em; color: var(--slate-500); }
+
+/* ---- Status chips & dots --------------------------------------------- */
+.chip {
+  display: inline-flex; align-items: center; gap: .4rem;
+  padding: .3rem .7rem; border-radius: 9999px; font-size: .78rem;
+  font-weight: 600; cursor: pointer; user-select: none;
+  border: 1px solid var(--slate-200); background: #fff; color: var(--slate-700);
+  transition: all .12s;
+}
+.chip .dot { width: 9px; height: 9px; border-radius: 9999px; }
+.chip.off { opacity: .4; }
+.chip:hover { border-color: var(--bank-blue); }
+
+.dot-online      { background: var(--st-online); }
+.dot-offline     { background: var(--st-offline); }
+.dot-low_cash    { background: var(--st-low_cash); }
+.dot-maintenance { background: var(--st-maintenance); }
+
+/* ---- Map markers (divIcon) ------------------------------------------- */
+.atm-marker {
+  width: 18px; height: 18px; border-radius: 9999px;
+  border: 2.5px solid #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,.4);
+}
+.atm-marker.s-online      { background: var(--st-online); }
+.atm-marker.s-offline     { background: var(--st-offline); animation: blink 1.2s infinite; }
+.atm-marker.s-low_cash    { background: var(--st-low_cash); }
+.atm-marker.s-maintenance { background: var(--st-maintenance); }
+@keyframes blink { 50% { opacity: .35; } }
+
+.hub-marker {
+  width: 30px; height: 30px; border-radius: 8px; background: var(--bank-navy);
+  border: 3px solid #fcd34d; color: #fcd34d; font-size: 16px;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,.5);
+}
+.veh-marker {
+  width: 30px; height: 30px; border-radius: 9999px; background: #fff;
+  border: 3px solid var(--bank-blue); font-size: 16px;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 2px 8px rgba(37,99,235,.5);
+}
+.site-marker {
+  width: 26px; height: 26px; border-radius: 9999px;
+  background: rgba(37,99,235,.15); border: 2px dashed var(--bank-blue);
+  color: var(--bank-blue); font-size: 15px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* ---- Leaflet popup --------------------------------------------------- */
+.leaflet-popup-content { margin: 12px 14px; min-width: 210px; }
+.leaflet-popup-content-wrapper { border-radius: 12px; }
+.popup-title { font-weight: 700; font-size: .95rem; color: var(--bank-navy); }
+.popup-sub   { font-size: .72rem; color: var(--slate-500); margin-bottom: .5rem; }
+.popup-row   { display: flex; justify-content: space-between; gap: 1rem;
+               font-size: .8rem; padding: .12rem 0; }
+.popup-row span:first-child { color: var(--slate-500); }
+.popup-row span:last-child  { font-weight: 600; }
+.cashbar { height: 7px; border-radius: 9999px; background: var(--slate-200);
+           overflow: hidden; margin-top: 3px; }
+.cashbar > div { height: 100%; border-radius: 9999px; }
+
+/* ---- Worklist rows --------------------------------------------------- */
+.work-row {
+  display: flex; align-items: center; gap: .75rem; padding: .6rem .75rem;
+  border-radius: 10px; cursor: pointer; border: 1px solid transparent;
+}
+.work-row:hover { background: var(--slate-50); border-color: var(--slate-200); }
+.pri-badge { font-size: .65rem; font-weight: 800; padding: .12rem .45rem;
+             border-radius: 6px; color: #fff; }
+
+/* ---- Maps ------------------------------------------------------------ */
+.map { width: 100%; height: 100%; min-height: 60vh; border-radius: 14px; z-index: 0; }
+@media (max-width: 1024px) { .map { min-height: 55vh; } }
+
+/* ---- Range slider ---------------------------------------------------- */
+input[type="range"] { accent-color: var(--bank-blue); }
+
+/* ---- Loading overlay ------------------------------------------------- */
+.spinner {
+  width: 42px; height: 42px; border: 4px solid var(--slate-200);
+  border-top-color: var(--bank-blue); border-radius: 9999px;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ---- Choropleth legend ----------------------------------------------- */
+.legend-bar { height: 10px; border-radius: 6px;
+  background: linear-gradient(90deg,#dc2626,#f59e0b,#fde047,#86efac,#16a34a); }
+
+/* ---- RTL tweaks ------------------------------------------------------- */
+body[dir="rtl"] .tab-btn { font-weight: 700; }
+body[dir="rtl"] .kpi-label { letter-spacing: 0; }
+
+/* hide scrollbars on tab strip but keep scroll */
+.tabstrip::-webkit-scrollbar { height: 0; }
+
+/* simple fade for tab panels */
+.tab-panel { animation: fade .25s ease; }
+@keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; } }
