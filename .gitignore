@@ -4,6 +4,7 @@ __pycache__/
 Thumbs.db
 .claude/
 
-# internal sales material — never publish
-Bank_ATM_GIS_FAQ_AR.docx
+# internal sales/planning material — never publish
+*.docx
 scripts/build_faq.py
+scripts/build_roadmap.py
