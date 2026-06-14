@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+.claude/
+
+# internal sales material — never publish
+Bank_ATM_GIS_FAQ_AR.docx
+scripts/build_faq.py
